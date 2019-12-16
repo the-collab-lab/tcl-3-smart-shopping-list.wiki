@@ -1,0 +1,1 @@
+1. As a component, I want to be able to read from and write to the Firestore database #23
