@@ -1,0 +1,1 @@
+Monday: I (Nikema) am setting up my local environment and will create the branch for this week's story. We will meet tomorrow afternoon to check in a make sure we're on the same page.
