@@ -15,6 +15,10 @@ Monday:
 
 ✅ [Created the feature branch for this week](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/tree/mr-np-add-router)
 
+> Nikema's Thoughts: I've had a break from coding and getting back to git felt a little intimidating. I had fun setting up this wiki page and adding the AC where we can see it easily. I've used the React router before but I don't remember anything about it so I'll be looking through the docs and old code before our pairing session tomorrow.
+![alright, alright, alright](https://media.giphy.com/media/lgRNj0m1oORfW/giphy.gif)
+***
+
 Tuesday:
 
 ⬜️ Meeting at 1:00pm PST to pair
