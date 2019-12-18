@@ -1,1 +1,11 @@
 1. As a component, I want to be able to read from and write to the Firestore database #23
+
+AC:
+- The following have been added as project dependencies: firebase & react-firestore
+- Make a change in the Firestore database and it shows up in the app
+- Make a change in the app and it shows up in the Firestore database
+
+---------------------------------------------------------------------
+2019 Dec 17
+Updated Wiki to include the Acceptance Components.  Radhika and I could not meet tonight after all and our schedules do not coordinate until Thursday night. I broke down and scanned cohort #2s Wiki because I am an anxious individual and found a number of articles that they found helpful to try and familiarize myself with this, will do some more work on this and in learning React Wednesday.   
+----
