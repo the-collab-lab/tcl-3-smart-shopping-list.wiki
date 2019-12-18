@@ -4,9 +4,9 @@ AC:
 
    ✅ [react-router-dom has been added as a project dependency](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/83a43ecf6ad36edbcea233dbcfceaa5a7988b174)
 
-   ⬜️ Click a link within the app to show a different view in the app
+   ✅ Click a link within the app to show a different view in the app
 
-   ⬜️ When a link is clicked, the browser URL updates to represent the current view
+   ✅ When a link is clicked, the browser URL updates to represent the current view
 
 
 ***
@@ -21,6 +21,14 @@ Monday:
 
 Tuesday:
 
-⬜️ Meeting at 1:00pm PST to pair
+✅ Meeting at 1:00pm PST to pair
 
 Mike, I made a [commit](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/90ebee2bd90d33859586c865926696e47adbd3da). I gotta run out right now but I'll write about what I did and what I was thinking shortly.
+
+-- Nikema
+
+Wednesday:
+
+I went ahead and removed the boilerplate React stuff. I explained my thinking in the [last commit](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/d95110305204e0ce24e45bb8ee76328975848940). 
+
+-- Nikema
