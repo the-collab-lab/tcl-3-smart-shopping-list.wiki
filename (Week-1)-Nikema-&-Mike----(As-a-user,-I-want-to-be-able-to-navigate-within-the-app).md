@@ -23,3 +23,4 @@ Tuesday:
 
 ⬜️ Meeting at 1:00pm PST to pair
 
+Mike, I made a [commit](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/90ebee2bd90d33859586c865926696e47adbd3da). I gotta run out right now but I'll write about what I did and what I was thinking shortly.
