@@ -32,3 +32,15 @@ Wednesday:
 I went ahead and removed the boilerplate React stuff. I explained my thinking in the [last commit](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/d95110305204e0ce24e45bb8ee76328975848940). 
 
 -- Nikema
+
+Thursday:
+-- Mike 
+Looked over Nikema's commit. 
+
+Friday:
+
+-- Mike and Nikema 
+
+We talked about the commit and agreed that this is what we wanted to PR.
+
+Created PR: [Week 1 Nikema and Mike PR](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/42)
