@@ -1,8 +1,8 @@
 # 1. As a component, I want to be able to read from and write to the Firestore database
 
 AC:
-- [ ] The following have been added as project dependencies: firebase & react-firestore
-- [ ] Make a change in the Firestore database and it shows up in the app
+- [x ] The following have been added as project dependencies: firebase & react-firestore
+- [x ] Make a change in the Firestore database and it shows up in the app
 - [ ] Make a change in the app and it shows up in the Firestore database
 
 ---------------------------------------------------------------------
@@ -15,3 +15,7 @@ Updated Wiki to include the Acceptance Components. Installed firebase on my mach
 2019 Dec 20
 
 Lars worked with me to fix my repository.  we added the dependencies and committed the changes.  I am excited because I have a sense of where I need to go and what I need to do.  
+
+2019 Dec 21
+
+Lars and I worked to resolve the issue of drawing data into our app.  We finally broke down and looked at the code he had already written.  We were having problems with promises and had to add a lot of async and await into the code.  We added a button that allows one to refresh the page with data from the database.
