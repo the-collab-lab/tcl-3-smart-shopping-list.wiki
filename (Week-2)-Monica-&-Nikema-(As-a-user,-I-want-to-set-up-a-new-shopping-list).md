@@ -1,1 +1,15 @@
+Project Brief: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/blob/master/PROJECT-BRIEF.md
+
+Our Story This Week: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/issues/25
+
+A shopping list consists of a set of items associated with a user’s token. Tokens can be shared with other users to allow them to co-manage a given list. Creating a new list consists of the following:
+
+    [ ] Generate a new, unique token
+    [ ] Save the token to localStorage
+    [ ] Show the user the list view
+
+The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
+
+****
+
 We meet today! I don't know where to start yet.
