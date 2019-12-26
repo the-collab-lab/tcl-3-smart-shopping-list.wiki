@@ -15,3 +15,6 @@ The following script can be used to generate a suitable token: https://gist.gith
 We meet today! I don't know where to start yet.
 
 TODO: Create the branch for this story
+
+local storage resources: 
+https://www.robinwieruch.de/local-storage-react
