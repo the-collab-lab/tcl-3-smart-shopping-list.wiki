@@ -4,7 +4,7 @@ Our Story This Week: https://github.com/the-collab-lab/tcl-3-smart-shopping-list
 
 A shopping list consists of a set of items associated with a user’s token. Tokens can be shared with other users to allow them to co-manage a given list. Creating a new list consists of the following:
 
-    [ ] Generate a new, unique token
+    [ ] Generate a new unique token
     [ ] Save the token to localStorage
     [ ] Show the user the list view
 
@@ -22,3 +22,5 @@ https://www.robinwieruch.de/local-storage-react
 *****
 Pairing Session (12/25)
 - We were able to import the token.js file to the project and generate a token that was displayed in a component.
+
+https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/2ab6343f8873cce3328226830e8c2c07f0fd8032
