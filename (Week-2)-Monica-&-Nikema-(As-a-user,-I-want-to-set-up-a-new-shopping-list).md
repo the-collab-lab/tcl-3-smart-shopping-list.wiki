@@ -18,3 +18,7 @@ TODO: Create the branch for this story
 
 local storage resources: 
 https://www.robinwieruch.de/local-storage-react
+
+*****
+Pairing Session (12/25)
+- We were able to import the token.js file to the project and generate a token that was displayed in a component.
