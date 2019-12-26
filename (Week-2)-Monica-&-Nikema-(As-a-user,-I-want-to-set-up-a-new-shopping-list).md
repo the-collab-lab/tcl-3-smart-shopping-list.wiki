@@ -30,3 +30,6 @@ Pairing Session (12/25)
 ✅ [Generate a new unique token](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/2ab6343f8873cce3328226830e8c2c07f0fd8032)
 
 After our session, I went back and [fixed a bug](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/53511b9698fe957fcdfb596160cd51da05c2c0f4). The new component wasn't being imported. It was importing List.js twice. I pointed it out on a comment in the commit. (Nikema) 
+***
+
+Ok, this is really cool. Check out our branch on codesandbox https://codesandbox.io/s/github/the-collab-lab/tcl-3-smart-shopping-list/tree/mj-np-new-shopping-list/?fontsize=14&hidenavigation=1&theme=dark
