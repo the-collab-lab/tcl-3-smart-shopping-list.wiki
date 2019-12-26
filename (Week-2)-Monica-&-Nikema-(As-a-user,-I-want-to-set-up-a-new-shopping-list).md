@@ -4,9 +4,14 @@ Our Story This Week: https://github.com/the-collab-lab/tcl-3-smart-shopping-list
 
 A shopping list consists of a set of items associated with a user’s token. Tokens can be shared with other users to allow them to co-manage a given list. Creating a new list consists of the following:
 
-    [ ] Generate a new unique token
-    [ ] Save the token to localStorage
-    [ ] Show the user the list view
+✅ Generate a new unique token
+
+⬜️ Save the token to localStorage
+
+local storage resources: 
+- https://www.robinwieruch.de/local-storage-react
+
+⬜️ Show the user the list view
 
 The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
 
@@ -14,13 +19,14 @@ The following script can be used to generate a suitable token: https://gist.gith
 
 We meet today! I don't know where to start yet.
 
-TODO: Create the branch for this story
+TODO: Create the branch for this story (done ✅)
 
-local storage resources: 
-https://www.robinwieruch.de/local-storage-react
+
 
 *****
 Pairing Session (12/25)
 - We were able to import the token.js file to the project and generate a token that was displayed in a component.
 
-https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/2ab6343f8873cce3328226830e8c2c07f0fd8032
+✅ [Generate a new unique token](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/2ab6343f8873cce3328226830e8c2c07f0fd8032)
+
+After our session, I went back and [fixed a bug](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/commit/53511b9698fe957fcdfb596160cd51da05c2c0f4). The new component wasn't being imported. It was importing List.js twice. I pointed it out on a comment in the commit. (Nikema) 
