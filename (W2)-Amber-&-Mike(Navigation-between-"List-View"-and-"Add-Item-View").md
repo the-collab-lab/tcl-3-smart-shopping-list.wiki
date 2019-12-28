@@ -34,4 +34,8 @@ I finally got a chance to review this week's stories.
 
 ### Saturday December 28 sync
 
+**Work**
+* Amber took lead for 5.1 today. Andrew helping us out figuring out how to solve this problem
+* Mike too lead for 5.2 where he created an `AddItemHeader component` that allows the user to click an arrow img to send them to the List View
 
+** Sync Overview **
