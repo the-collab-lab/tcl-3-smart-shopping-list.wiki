@@ -15,3 +15,19 @@ I finally got a chance to review this week's stories.
 * How would we like to work together on this?
 * I apologize for it being hard to be contacted this week was a wash with holidays and traveling back to the states.
 
+***
+
+### Friday December 27 Sync
+
+**Overview**
+* Meet and Greet. Get to know each other a little more. Realized that we went to the same bootcamp!
+* Established role: Amber in the driver's seat. Mike researcher and documentation.
+* Amber installed yarn for the first time woot woot!
+* Decided to create a Home.js component for 5.1
+* Looking to add style for both components and add them in a container
+
+**Questions of the day**
+* We were debating whether to use Flex Box or Float and ended up using Float. Would it be best to use Flex Box since it's used more often currently?
+* Struggling styling `ActiveClassName`
+
+
