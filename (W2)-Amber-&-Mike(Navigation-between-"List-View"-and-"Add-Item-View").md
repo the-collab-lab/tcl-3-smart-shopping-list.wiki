@@ -30,4 +30,8 @@ I finally got a chance to review this week's stories.
 * We were debating whether to use Flex Box or Float and ended up using Float. Would it be best to use Flex Box since it's used more often currently?
 * Struggling styling `ActiveClassName`
 
+***
+
+### Saturday December 28 sync
+
 
