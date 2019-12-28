@@ -38,4 +38,13 @@ I finally got a chance to review this week's stories.
 * Amber took lead for 5.1 today. Andrew helping us out figuring out how to solve this problem
 * Mike too lead for 5.2 where he created an `AddItemHeader component` that allows the user to click an arrow img to send them to the List View
 
-** Sync Overview **
+**Sync Overview** 
+* Amber and I went over the code that we both did.
+* We worked on Git Pull conflicts that were happening and fixed the code so that Mike's 5.2 is being used with Amber's 5.1
+* We tested the code in different browsers after the final commit and created a PR
+
+**Challenges for this week**
+* The holidays and Mike's traveling got us worried if we were going to finish this story in time.
+* Pull conflicts. When adding code locally and someone else pushes during it how do we save the code that hasn't been pushed yet when that coder hasn't pulled the updated commit?
+
+
