@@ -2,18 +2,24 @@ Project Brief: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/blob/
 
 Our Story This Week: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/issues/25
 
+Our PR: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/47
+
 A shopping list consists of a set of items associated with a user’s token. Tokens can be shared with other users to allow them to co-manage a given list. Creating a new list consists of the following:
 
 ✅ Generate a new unique token
 
-⬜️ Save the token to localStorage
+✅ Save the token to localStorage
+
+✅ Show the user the list view
+
+The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
+
+****
 
 local storage resources: 
 - https://www.robinwieruch.de/local-storage-react
-
-⬜️ Show the user the list view
-
-The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
+- https://medium.com/@andrewmyint/infinite-loop-inside-useeffect-react-hooks-6748de62871
+- https://egghead.io/lessons/react-store-values-in-localstorage-with-the-react-useeffect-hook
 
 ****
 
@@ -35,10 +41,7 @@ After our session, I went back and [fixed a bug](https://github.com/the-collab-l
 Ok, this is really cool. Check out our branch on codesandbox https://codesandbox.io/s/github/the-collab-lab/tcl-3-smart-shopping-list/tree/mj-np-new-shopping-list/?fontsize=14&hidenavigation=1&theme=dark
 
 ****
-Pairing 12/28
-
-https://medium.com/@andrewmyint/infinite-loop-inside-useeffect-react-hooks-6748de62871
-https://egghead.io/lessons/react-store-values-in-localstorage-with-the-react-useeffect-hook
+Pairing (12/28)
 
 I made a small change and a [new commit](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/47/commits/a00b1cedcc38ddab18dcd21b581458d87cd4ddab).
  ![changes in last commit](https://p112.p2.n0.cdn.getcloudapp.com/items/BluN4Yq7/Image+2019-12-28+at+10.03.31+PM.png?v=9e96ba0a78f1074b0e4f61b215315a0f)
