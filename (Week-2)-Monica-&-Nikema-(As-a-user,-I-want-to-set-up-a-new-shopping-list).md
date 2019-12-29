@@ -38,3 +38,4 @@ Ok, this is really cool. Check out our branch on codesandbox https://codesandbox
 Pairing 12/28
 
 https://medium.com/@andrewmyint/infinite-loop-inside-useeffect-react-hooks-6748de62871
+https://egghead.io/lessons/react-store-values-in-localstorage-with-the-react-useeffect-hook
