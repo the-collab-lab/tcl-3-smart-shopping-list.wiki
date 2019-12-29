@@ -33,3 +33,8 @@ After our session, I went back and [fixed a bug](https://github.com/the-collab-l
 ***
 
 Ok, this is really cool. Check out our branch on codesandbox https://codesandbox.io/s/github/the-collab-lab/tcl-3-smart-shopping-list/tree/mj-np-new-shopping-list/?fontsize=14&hidenavigation=1&theme=dark
+
+****
+Pairing 12/28
+
+https://medium.com/@andrewmyint/infinite-loop-inside-useeffect-react-hooks-6748de62871
