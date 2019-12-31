@@ -9,5 +9,6 @@ More Resources I'm looking at:
 - [Getting Started With Cloud Firestore on the Web - Firecasts](https://www.youtube.com/watch?v=2Vf1D-rUMwE&list=PLl-K7zZEsYLmnJ_FpMOZgyg6XcIGBu2OX)
 - [Getting Started with Firebase on the Web](https://goo.gl/vtAWK8)
 - [Official Cloud Firestore for Web documentation](https://goo.gl/tTJ2yK)
+- [React Firestore](https://github.com/green-arrow/react-firestore#readme) The current list on the app is using this set of components
 
 --Nikema
