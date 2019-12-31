@@ -25,7 +25,8 @@ AC:
 * Create Plan and Small Tasks
 
 **Notes**
-*6.1
+
+* 6.1
   * We will need to add another input below 'Add Item' Input that a uses can choose when they will next buy this item.
   * FE & BE Code
   * Monica will work on the FE side
@@ -37,6 +38,7 @@ AC:
 * 6.3
   * We need follow up with team how we should go in accomplishing this problem
   * Deadline to reach out to team is today
+* We will be trying the PR Draft that Steve shared with Mike 
 
 
 **Questions**
