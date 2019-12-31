@@ -15,3 +15,15 @@ AC:
 * Along with the item name, an integer corresponding to the estimated number of days until next purchase is saved: 7 for "Soon", 14 for "Kind of soon", and 30 for "Not soon"
 
 ***
+
+## Sync 1: December 30 
+
+**Overview**
+* Meet and greet
+* Establish Roles
+* Review Story
+* Create Plan and Small Tasks
+
+**Notes**
+
+**Questions**
