@@ -66,3 +66,6 @@ AC:
   1. Ask help how do I use Firebase?
   2. Main: to add 'next purchase' to firestore
   3. Make sure it runs with the FE
+
+***
+https://codesandbox.io/s/github/the-collab-lab/tcl-3-smart-shopping-list/tree/mj-mr-add-new-item-to-list
