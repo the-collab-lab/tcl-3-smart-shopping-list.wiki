@@ -1,3 +1,8 @@
+This token `baron flew gibby` is associated with several list items in the database
+https://console.firebase.google.com/project/tcl-3-smart-shopping-list/database/firestore/data~2F
+
+*****
+
 Finishing up the story from last week - https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(Week-2)-Monica-&-Nikema-(As-a-user,-I-want-to-set-up-a-new-shopping-list)
 
 PR: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/47
