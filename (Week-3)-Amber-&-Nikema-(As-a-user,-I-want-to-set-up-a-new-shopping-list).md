@@ -1,7 +1,18 @@
 Finishing up the story from last week - https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(Week-2)-Monica-&-Nikema-(As-a-user,-I-want-to-set-up-a-new-shopping-list)
 
 PR: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/47
+*****
+A shopping list consists of a set of items associated with a user’s token. Tokens can be shared with other users to allow them to co-manage a given list. Creating a new list consists of the following:
 
+✅ Generate a new unique token
+
+✅ Save the token to localStorage
+
+⬜️  Show the user the list view
+
+The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
+
+*****
 ### The requested changes from Andrew:
 *****
  This is a great start, but is a little incomplete. Importantly, from the story description:
