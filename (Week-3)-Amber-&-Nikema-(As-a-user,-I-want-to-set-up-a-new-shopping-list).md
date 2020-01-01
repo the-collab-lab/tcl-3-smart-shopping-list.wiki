@@ -8,7 +8,7 @@ A shopping list consists of a set of items associated with a user’s token. Tok
 
 ✅ Save the token to localStorage
 
-⬜️  Show the user the list view
+⬜️ Show the user the list view
 
 The following script can be used to generate a suitable token: https://gist.github.com/segdeha/21a42618ce5a54916c5b58d36ec2992e
 
@@ -39,3 +39,26 @@ More Resources I'm looking at:
 - [React Firestore](https://github.com/green-arrow/react-firestore#readme) The current list on the app is using this set of components
 
 --Nikema
+
+I need to look up the Context API 
+
+- https://www.taniarascia.com/using-context-api-in-react/
+
+## Brainstorming/Pair Programming 1/1/2020
+
+### How do we satisfy this story?
+
+If creating a new list, clear any token if it exists in localstorage
++ Generate a new token
+
+If retrieving
++ grab token from localstorage
+
+The add item will need access to the token string so it can be added to the database
+
++ Add item to the new list
++ Send token and item to the database
++ Show list of all items associated with a given token
+
+
+
