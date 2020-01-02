@@ -65,5 +65,7 @@ The add item will need access to the token string so it can be added to the data
 + Send token and item to the database
 + Show list of all items associated with a given token
 
+*****
+Our query was fine we needed to build an index because it is a compound query
 
-
+![List associated with token](https://p112.p2.n0.cdn.getcloudapp.com/items/Jru7DD62/Image+2020-01-01+at+6.49.46+PM.png?v=cc1ec73491123be99143509cd884c8e7)
