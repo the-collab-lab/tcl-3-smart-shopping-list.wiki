@@ -72,3 +72,5 @@ Our query was fine we needed to build an index because it is a compound query
 
 At Andrew's suggestion, I changed the query from the hard-coded token to the one saved in local storage.
 https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/49/commits/3c28ba36488c5a90294cbbbccd5425632c585ac8#r362364011 
+
+![List associated with token](https://p112.p2.n0.cdn.getcloudapp.com/items/ApuOzzEG/Image+2020-01-01+at+7.20.43+PM.png?v=06b11e12a800e2bc264e1dd4b1d72089)
