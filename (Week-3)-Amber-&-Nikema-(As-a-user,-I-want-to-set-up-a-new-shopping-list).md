@@ -5,7 +5,7 @@ https://console.firebase.google.com/project/tcl-3-smart-shopping-list/database/f
 
 Finishing up the story from last week - https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(Week-2)-Monica-&-Nikema-(As-a-user,-I-want-to-set-up-a-new-shopping-list)
 
-PR: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/47
+PR: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/49
 *****
 A shopping list consists of a set of items associated with a user’s token. Tokens can be shared with other users to allow them to co-manage a given list. Creating a new list consists of the following:
 
@@ -69,3 +69,6 @@ The add item will need access to the token string so it can be added to the data
 Our query was fine we needed to build an index because it is a compound query
 
 ![List associated with token](https://p112.p2.n0.cdn.getcloudapp.com/items/Jru7DD62/Image+2020-01-01+at+6.49.46+PM.png?v=cc1ec73491123be99143509cd884c8e7)
+
+At Andrew's suggestion, I changed the query from the hard-coded token to the one saved in local storage.
+https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/49/commits/3c28ba36488c5a90294cbbbccd5425632c585ac8#r362364011 
