@@ -90,3 +90,9 @@ Monica please add notes from today
 **Notes**
 - Had a conversation with Nikema and decided to pull the latest merge and work on a new branch with the code I worked on perviously
 - Luckily it was an easy refactor and everything should be working
+
+**Firebase view**
+
+
+
+
