@@ -71,3 +71,22 @@ AC:
 
 ***
 https://codesandbox.io/s/github/the-collab-lab/tcl-3-smart-shopping-list/tree/mj-mr-add-new-item-to-list
+
+***
+
+## Sync 2: January 2
+
+6.1
+- We were able to create a form for `nextExpectedPurchase` using Radio buttons
+6.2
+
+***
+
+## Sync 3: January 3
+
+Monica please add notes from today
+
+
+**Notes**
+- Had a conversation with Nikema and decided to pull the latest merge and work on a new branch with the code I worked on perviously
+- Luckily it was an easy refactor and everything should be working
