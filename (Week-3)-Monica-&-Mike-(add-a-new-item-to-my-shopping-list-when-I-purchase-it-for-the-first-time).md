@@ -95,4 +95,20 @@ Monica please add notes from today
 
 
 
+### Difference was on the Data Structure
 
+**Before**
+Note: This put's the collection on the token
+
+`const addItem = () => {`
+  `const token = window.localStorage.getItem('token');`
+  `firestore.collection(token).doc(name).set(data);`
+`}`
+
+
+**After**
+Note: this put's the collection on items
+
+` const addItem = name => {`
+    `firestore.collection('items').add({ name, token, nextExpectedPurchase });`
+  `};`
