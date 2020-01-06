@@ -8,3 +8,4 @@ When you start your work for the week, come here and make a new page for your pa
 - [(W2) Amber & Mike (Navigating between Add Item and Item View)](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(W2)-Amber-&-Mike(Navigation-between-%22List-View%22-and-%22Add-Item-View%22))
 - [(W3) Amber & Nikema (Set up a new shopping list)](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(Week-3)-Amber-&-Nikema-(As-a-user,-I-want-to-set-up-a-new-shopping-list))
 - [(W3) Monica & Mike (Add new Item to List )](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(Week-3)-Monica-&-Mike-(add-a-new-item-to-my-shopping-list-when-I-purchase-it-for-the-first-time))
+- [(W4) Nikema and Mike (Check Input Values if their are Duplicates in Database)](https://github.com/the-collab-lab/tcl-3-smart-shopping-list/wiki/(W4)-Nikema-and-Mike-(Check-Input-Values-if-their-are-Duplicates-in-Database))
