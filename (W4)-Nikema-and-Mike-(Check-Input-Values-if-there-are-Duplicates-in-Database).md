@@ -24,4 +24,20 @@
 * Set Week Plan
 * Parking Lot (Things we brought up but not important)
 
+**Notes**
+* 7.1 We will use a ruby error from Mike's old code
+* 7.2 Regular Expression? Would this be the best route or should we use Mike's Normalized?
+  * [Regex /Regular Expression ](https://stackoverflow.com/questions/3303420/regex-to-remove-all-special-characters-from-string)
+
+**Questions**
+* 7.3 The user’s original input should be what gets saved in the database. Whatever the originally put in the box gets saved but you check if doesn't match what is already on the list. Andrew?
+
+**Next Steps**
+* 7.1 Mike 
+* 7.2 Nikema
+* Nikema will create a branch and PR Draft 
+* We will meet again Wed @ 8pm
+* Maybe a little Cypress at the end of the week??
+* Maybe make this app a little prettier???
+
 
