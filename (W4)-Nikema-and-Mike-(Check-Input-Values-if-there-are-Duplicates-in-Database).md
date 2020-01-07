@@ -7,3 +7,21 @@
 * **7.3** The user’s original input should be what gets saved in the database
 
 ***
+
+## Problem Solving (George Polya)
+
+* To solve a problem, ask these questions
+  * What are the unknown aspects?
+  * What do you know? What data do you have?
+  * What constraints and what rules apply?
+***
+
+## Sync January 6th
+
+**Overview**
+* Greet
+* Review & Understand Story
+* Set Week Plan
+* Parking Lot (Things we brought up but not important)
+
+
