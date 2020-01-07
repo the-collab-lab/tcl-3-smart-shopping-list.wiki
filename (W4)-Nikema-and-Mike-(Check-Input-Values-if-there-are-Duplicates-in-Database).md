@@ -1,5 +1,7 @@
 # 7. As a user, I want to be alerted when I’m entering an item that is the same as something already on my list so I can avoid duplicate items #29
 
+PR: https://github.com/the-collab-lab/tcl-3-smart-shopping-list/pull/53
+
 **AC:**
 
 * **7.1** Show an error message if the user tries to submit a new item that has the exact same name as an existing item
@@ -35,7 +37,7 @@
 **Next Steps**
 * 7.1 Mike 
 * 7.2 Nikema
-* Nikema will create a branch and PR Draft 
+* Nikema will create a branch and PR Draft ✅
 * We will meet again Wed @ 8pm
 * Maybe a little Cypress at the end of the week??
 * Maybe make this app a little prettier???
