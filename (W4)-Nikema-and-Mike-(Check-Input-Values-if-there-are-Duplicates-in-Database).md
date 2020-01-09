@@ -52,4 +52,11 @@ input = input.replace(/[^a-zA-Z\s]/g, "").toLowerCase()
 * Maybe a little Cypress at the end of the week??
 * Maybe make this app a little prettier???
 
+*****
+https://reactjs.org/docs/context.html 
+
+ https://www.andreasreiterer.at/dynamically-add-classes/
+
+ https://reactjs.org/docs/faq-styling.html
+
 
