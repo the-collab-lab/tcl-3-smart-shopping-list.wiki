@@ -11,7 +11,7 @@
     On the onboarding screen, the user can tap to reveal a field where they can enter an existing token
     Entering the token and hitting submit saves the token to localStorage, effectively giving them joint control of the list
 
-**January 8th:**
+**(January 8th):**
 
 I have questions about the AC and the tasks to be completed. Once I figure these out, I think that we will be on the right track to finishing Story 4:
 
