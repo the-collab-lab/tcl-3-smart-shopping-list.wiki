@@ -19,4 +19,4 @@ I have questions about the AC and the tasks to be completed. Once I figure these
 * On what page will we need to write this new code?
 * How do we create a draft PR?
 
-
+Edit: 1/8/2020, I created the branch for Story 4. I added a comment on the NewList.js page beforehand to ensure that I had done it correctly.
