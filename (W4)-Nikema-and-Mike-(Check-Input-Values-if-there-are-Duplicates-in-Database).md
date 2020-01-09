@@ -59,4 +59,5 @@ https://reactjs.org/docs/context.html 
 
  https://reactjs.org/docs/faq-styling.html
 
+Mike, another way to handle the error message is with conditional rendering. Something to think about?
 
