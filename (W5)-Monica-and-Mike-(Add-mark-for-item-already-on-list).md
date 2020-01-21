@@ -26,7 +26,7 @@
 * Create a component that marks an item 
 
 
-** What know right now **
+**What know right now**
 
 1. We need a library that keeps track of time. Like a time stamp
 2. How to add "last date when it's purchased" data point to firebase
@@ -34,22 +34,22 @@
 4. ?? We should ask Andrew: Create a function that check a certain state to firebase to compare what items has been there more than 24 hours
 5. Answer if the item is there more than 24hrs the check mark goes away
 
-** Next Steps (Ground Rules) **
+**Next Steps (Ground Rules**
 
 1. Figure out how many times we want to meet
-  * Monday, Wed for sure. Possibly Friday and Saturday Mid Day, Sunday before the sync
+   * Monday, Wed for sure. Possibly Friday and Saturday Mid Day, Sunday before the sync
 2. set small goals for every sync
-  * Share Deliverables
-  * What are the issues we are stuck on
-  * What are the wins since last sync
-  * What are next steps and small goals for next sync
-  * Pair Program
+   * Share Deliverables
+   * What are the issues we are stuck on
+   * What are the wins since last sync
+   * What are next steps and small goals for next sync
+   * Pair Program
 2. On non sync hours what each team member will work on 
-  * Have your goal/deliverable done by next sync
+   * Have your goal/deliverable done by next sync
 3. Set expectation 
-  * To meet 1hr min session (if we need to go over we are perfect with that)
+   * To meet 1hr min session (if we need to go over we are perfect with that)
 
-** Next Steps for 1/20/19 **
+**Next Steps for 1/20/19**
 1. Research on Tasks 1, 2, and 3. Write down how you would try to solve it?
 
 1. We need a library that keeps track of time. Like a time stamp (What's that library framework- find library)
@@ -73,6 +73,31 @@
 - T1. Find that framework
 - T2. Firebase Datapoint
 - Next Tuesday: 6pm PST/9pm EST
+
+## Sync Tuesday 1/21
+
+**PreSync Notes**
+- **Tip for saving the purchase date:** start by looking at the Firestore docs to see what format the database is expecting to have sent to it.
+
+- **As far as rendering the checkmark (not checkbox, for now) or not,** what I’d recommend is something like the following (off the top of my head, not tested, pseudocode):
+In `List.js` where we currently have this:
+
+`
+{shoppingList.map((item, index) => (
+    <li key={index}>{item.name}</li>
+))}
+`
+Change it to something more like this:
+
+`{shoppingList.map((item, index) => (
+    <li key={index}>
+        {isLessThan24hrs(item.last_purchase_date) ? <Checkmark/> : null}
+        {item.name}
+    </li>
+))}`
+
+The above implies you’ll need to write the `isLessThan24hrs` function and a new `Checkmark` component.
+
 
 
 
