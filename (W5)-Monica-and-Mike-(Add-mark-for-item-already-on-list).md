@@ -57,6 +57,24 @@
 3. Create a component that adds a check box next to an item (Psuedocode or find examples on how to do this)
 4. 4pm Next sync 2hr block ten min break 
 
+***
+
+## Sync Monday 1/20
+
+### What we did today:
+**Small Win**
+- We added input checkbox next to item
+
+**What we still need to accomplish**
+- Need to find a framework to time stamp
+- Need to figure out our 'lastPurchased' data point 
+
+**Next Steps**
+- T1. Find that framework
+- T2. Firebase Datapoint
+- Next Tuesday: 6pm PST/9pm EST
+
+
 
 
 
