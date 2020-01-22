@@ -99,6 +99,20 @@ Change it to something more like this:
 The above implies you’ll need to write the `isLessThan24hrs` function and a new `Checkmark` component.
 
 
+***
+
+## Sync Tuesday 1/21
+
+**Notes**
+- We have dayJS to convert time useable for firebase
+- Figure out how to append time to the item
+
+
+**NextStep**
+- Adding that time in firebase
+- To compare nowTime to previous. if its <= 24hrs then return this state (uncheck the box)
+
+
 
 
 
