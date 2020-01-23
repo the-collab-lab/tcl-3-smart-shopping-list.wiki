@@ -112,6 +112,22 @@ The above implies you’ll need to write the `isLessThan24hrs` function and a ne
 - Adding that time in firebase
 - To compare nowTime to previous. if its <= 24hrs then return this state (uncheck the box)
 
+***
+
+## Sync Wed 2/21
+
+**Questions/Steps**
+1. create function that compares lastPurchase date =< 24hrs. If > 24 then uncheckbox
+  - What values are we comparing is it time only or time + date
+  - How to uncheck the box
+
+
+**Notes**
+-
+
+**NextStep**
+
+
 
 
 
