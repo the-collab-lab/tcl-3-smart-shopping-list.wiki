@@ -1,5 +1,5 @@
 ## # Story 11: As an item, I want my estimated next purchase date to be computed at the time my purchase is recorded in the database #33
-##AC:
+**AC:**
 
     When a purchase is recorded, the estimated number of days until the next purchase date should be calculated and recorded in the database
 
