@@ -4,12 +4,12 @@
     When a purchase is recorded, the estimated number of days until the next purchase date should be calculated and recorded in the database
 
 Random Notes:
--We will need to create a component that keeps track of the number of purchases of an item.
--We had to make two branches in order to create 2 draft PRs.
--Must solve number of purchases first (and merge that branch) before we can work on the second branch.
--We need to figure out how to keep track of the number of purchases of an item. There's no way to track this just by clicking the checkmark. We need to create code that collects this number and displays it as a field in Firebase.
+* -We will need to create a component that keeps track of the number of purchases of an item.
+* -We had to make two branches in order to create 2 draft PRs.
+* -Must solve number of purchases first (and merge that branch) before we can work on the second branch.
+* -We need to figure out how to keep track of the number of purchases of an item. There's no way to track this just by clicking the checkmark. We need to create code that collects this number and displays it as a field in Firebase.
 
-Questions:
+* Questions:
 
--There is a comment in the estimate.js code that says "FIXME algorithm doesn't work when there's only 1 purchase in the database". Is that something that we need to fix, or has this already been addressed?
--Can you only make one PR per branch? (ETA: yes)
+* -There is a comment in the estimate.js code that says "FIXME algorithm doesn't work when there's only 1 purchase in the database". Is that something that we need to fix, or has this already been addressed?
+* -Can you only make one PR per branch? (ETA: yes)
