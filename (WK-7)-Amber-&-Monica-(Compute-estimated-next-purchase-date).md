@@ -16,4 +16,4 @@
 * -Can you only make one PR per branch? (ETA: yes)
 
 **Issues:**
-* Last purchase date did not populate in Firebase when we added a new item
+* Last purchase date did not populate in Firebase when we added a new item (ETA: issue fixed, I did not have the checkbox next to the item checked, so there was information that did not show in Firebase as a result).
