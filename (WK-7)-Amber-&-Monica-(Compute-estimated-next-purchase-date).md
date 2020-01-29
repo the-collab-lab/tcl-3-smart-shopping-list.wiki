@@ -3,7 +3,7 @@
 
     When a purchase is recorded, the estimated number of days until the next purchase date should be calculated and recorded in the database
 
-**Random Notes:**
+**Tasks to Complete:**
 * -We will need to create a component that keeps track of the number of purchases of an item.
 * -We had to make two branches in order to create 2 draft PRs.
 * -Must solve number of purchases first (and merge that branch) before we can work on the second branch.
