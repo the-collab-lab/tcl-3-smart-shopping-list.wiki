@@ -13,3 +13,6 @@
 
 * -There is a comment in the estimate.js code that says "FIXME algorithm doesn't work when there's only 1 purchase in the database". Is that something that we need to fix, or has this already been addressed?
 * -Can you only make one PR per branch? (ETA: yes)
+
+**Issues:**
+* Last purchase date did not populate in Firebase when we added a new item
