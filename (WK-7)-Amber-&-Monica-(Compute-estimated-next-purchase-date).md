@@ -8,7 +8,7 @@
 * -We had to make two branches in order to create 2 draft PRs.
 * -Must solve number of purchases first (and merge that branch) before we can work on the second branch.
 * -We need to figure out how to keep track of the number of purchases of an item. There's no way to track this just by clicking the checkmark. We need to create code that collects this number and displays it as a field in Firebase.
-* -Have to figure out how to update the counter in the database when you click item again in app. May be able to attach counter to checkbox. Have database check for id on button click, could possibly track number of purchases that way.
+* -Have to figure out how to update the counter in the database when you click item again in app. May be able to attach counter to checkbox. Have database check for id on button click, could possibly track number of purchases that way. (ETA: Need to track number of purchases when the checkbox is checked ONLY. Not when it is unchecked.)
 
 **Questions:**
 
