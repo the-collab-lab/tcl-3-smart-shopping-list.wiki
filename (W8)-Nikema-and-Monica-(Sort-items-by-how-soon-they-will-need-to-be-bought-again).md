@@ -21,3 +21,7 @@
 *Discuss final task with design team
 
 **First meeting tomorrow, 2/4/2020**
+
+https://firebase.google.com/docs/firestore/query-data/get-data
+
+https://github.com/green-arrow/react-firestore#readme
